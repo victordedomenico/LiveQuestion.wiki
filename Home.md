@@ -1,1 +1,1 @@
-Welcome to the LiveQuestion wiki!
+Bienvenue sur la documentation du projet LiveQuestion !
